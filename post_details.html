@@ -1,0 +1,292 @@
+<!doctype html>
+<html class="no-js" lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="x-ua-compatible" content="ie=edge">
+    <title>Post Details - Megasis Clone</title>
+    <meta name="description" content="A pixel-perfect clone of Megasis magazine and news HTML template by Colorlib.">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="shortcut icon" type="image/x-icon" href="https://images.unsplash.com/photo-1585829365295-ab7cd400c167?w=32&auto=format&fit=crop&q=60">
+
+    <!-- CSS CDN Dependencies -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/SlickNav/1.0.10/slicknav.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/magnific-popup.js/1.1.0/magnific-popup.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/lykmapipo/themify-icons@0.1.2/css/themify-icons.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/jquery-nice-select/1.1.0/css/nice-select.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <style>
+        .post-details-container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: #fff;
+            padding: 40px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.02);
+            border-radius: 4px;
+        }
+        .post-title {
+            font-size: 36px;
+            font-weight: 900;
+            line-height: 46px;
+            margin-bottom: 20px;
+        }
+        .post-meta-top {
+            font-size: 14px;
+            color: #888;
+            margin-bottom: 30px;
+            border-bottom: 1px solid #eee;
+            padding-bottom: 15px;
+        }
+        .post-body p {
+            font-size: 18px;
+            line-height: 32px;
+            color: #333;
+            margin-bottom: 25px;
+        }
+        .post-body blockquote {
+            font-size: 20px;
+            font-style: italic;
+            border-left: 4px solid #C70D0D;
+            padding: 20px 30px;
+            margin: 40px 0;
+            background: #f9f9ff;
+        }
+    </style>
+</head>
+<body>
+    <header>
+       <div class="header-area">
+        <div class="main-header ">
+            <div class="header-top ">
+               <div class="container-fluid">
+                  <div class="row">
+                    <div class="col-xl-12">
+                        <div class="d-flex justify-content-lg-between align-items-center justify-content-sm-end">
+                            <div class="header-info-mid">
+                                <!-- logo -->
+                                <div class="logo">
+                                    <a href="index.html">
+                                        <svg width="180" height="40" viewBox="0 0 180 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                            <text x="0" y="30" font-family="'Chivo', sans-serif" font-weight="900" font-size="28" fill="#131313" letter-spacing="2">MEGASIS</text>
+                                            <circle cx="150" cy="22" r="5" fill="#C70D0D"/>
+                                        </svg>
+                                    </a>
+                                </div>
+                            </div>
+                            <div class="header-info-right d-flex align-items-center">
+                               <ul>      
+                                <li><a href="login.html" class="header-btn">Sign in</a></li>                             
+                            </ul>
+                            <!-- Social -->
+                            <div class="header-social">
+                                <a href="https://www.fb.com/sai4ull"><i class="fab fa-facebook"></i></a>
+                                <a href="#"><i class="fab fa-instagram"></i></a>
+                                <a href="#"><i class="fab fa-twitter"></i></a>
+                                <a href="#"><i class="fab fa-youtube"></i></a>
+                                <a href="#"><i class="fab fa-vimeo-v"></i></a>
+                                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="header-bottom  header-sticky">
+        <div class="container-fluid">
+            <div class="row align-items-center">
+                <div class="col-xl-12">
+                    <div class="bottom-wrap d-flex justify-content-between align-items-center">
+                        <!-- logo 2 -->
+                        <div class="logo2">
+                            <a href="index.html">
+                                <svg width="180" height="40" viewBox="0 0 180 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <text x="0" y="30" font-family="'Chivo', sans-serif" font-weight="900" font-size="28" fill="#131313" letter-spacing="2">MEGASIS</text>
+                                    <circle cx="150" cy="22" r="5" fill="#C70D0D"/>
+                                </svg>
+                            </a>
+                        </div>
+                        <!-- Main-menu -->
+                        <div class="main-menu d-none d-lg-block">
+                            <nav>                                                
+                                <ul id="navigation">     
+                                    <li><a href="index.html">Home</a></li>
+                                    <li><a href="#">Page</a>
+                                        <ul class="submenu">
+                                            <li><a href="blog.html">Blog</a></li>
+                                            <li><a href="blog_details.html">Blog Details</a></li>
+                                            <li><a href="post_details.html">Post Details</a></li>
+                                            <li><a href="category.html">Category</a></li>
+                                            <li><a href="elements.html">Element</a></li>
+                                            <li><a href="contact.html">Contact</a></li>
+                                        </ul>
+                                    </li>
+                                    <li><a href="category.html">Science</a></li>
+                                    <li><a href="category.html">Technology</a></li>
+                                    <li><a href="category.html">Beauty</a></li>
+                                    <li><a href="category.html">Health</a></li>
+                                    <li><a href="category.html">Arts & Culture</a></li>
+                                    <li><a href="category.html">Opinion</a></li>
+                                    <li><a href="category.html">Videos</a></li>
+                                    <li><a href="category.html">Gallery</a></li>
+                                </ul>
+                            </nav>
+                        </div>
+                        <!-- Search box -->
+                        <form class="search-form d-none d-sm-block" action="#">
+                            <i class="ti-search"></i>
+                            <input type="search" class="form-control" placeholder="Search Here" title="Search here">
+                        </form>
+                    </div>
+                </div> 
+                <!-- Mobile Menu -->
+                <div class="col-xl-12">
+                    <div class="mobile_menu d-block d-lg-none"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+</div>
+</header>
+<main>
+    <!-- breadcrumb Start-->
+    <div class="page-notification">
+        <div class="container-fluid">
+            <div class="row">
+                <div class="col-lg-12">
+                    <nav aria-label="breadcrumb">
+                        <ol class="breadcrumb">
+                            <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+                            <li class="breadcrumb-item"><a href="category.html">Technology</a></li> 
+                            <li class="breadcrumb-item active"><a href="#">Post Details</a></li> 
+                        </ol>
+                    </nav>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- breadcrumb End -->
+
+    <!-- Post Details Area Start -->
+    <section class="post-details-area pb-80">
+        <div class="container">
+            <div class="post-details-container">
+                <h1 class="post-title font-family-chivo">The world’s first fitness influencer was a Victorian strongman</h1>
+                <div class="post-meta-top">
+                    <span>by <strong>Pete Sariya</strong></span> | <span>June 4, 2026</span>
+                </div>
+                <div class="mb-4">
+                    <img src="https://images.unsplash.com/photo-1517838277536-f5f99be501cd?w=1000&auto=format&fit=crop&q=80" alt="Victorian Strongman" class="img-fluid rounded w-100">
+                </div>
+                <div class="post-body">
+                    <p>Long before social feeds and digital subscriptions, physical fitness promoters gathered crowds in theaters. Eugen Sandow, recognized as a Victorian strongman, constructed fitness regimens, manufactured tools, and built a global fanbase.</p>
+                    <p>His approach revolutionized muscular aesthetics, emphasizing symmetry, healthy diets, and precise workouts. Sandow's legacy forms the foundation of modern bodybuilding and wellness content.</p>
+                    <blockquote>
+                        "Strength is not merely physical performance, but a synthesis of symmetrical form and systematic nutrition."
+                    </blockquote>
+                    <p>Today, as fitness platforms expand dynamically online, Sandow's methods serve as a historical benchmark for visual influence and brand building.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Post Details Area End -->
+</main>
+<footer>
+    <div class="footer-wrapper">
+        <div class="footer-area footer-padding">
+            <div class="container">
+                <div class="row d-flex justify-content-between">
+                    <div class="col-xl-3 col-lg-3 col-md-4 col-sm-5">
+                        <div class="single-footer-caption mb-50">
+                            <div class="footer-tittle">
+                                <h4>About</h4>
+                                <ul>
+                                    <li><a href="#">Our Story</a></li>
+                                    <li><a href="#">Mission</a></li>
+                                    <li><a href="#">About Us</a></li>
+                                    <li><a href="#">News</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-xl-3 col-lg-3 col-md-4 col-sm-6">
+                        <div class="single-footer-caption mb-50">
+                            <div class="footer-tittle">
+                                <h4>Categories</h4>
+                                <ul>
+                                    <li><a href="#">Work</a></li>
+                                    <li><a href="#">Services</a></li>
+                                    <li><a href="#">Products</a></li>
+                                    <li><a href="#">Tips & Tricks</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-xl-3 col-lg-3 col-md-4 col-sm-6">
+                        <div class="single-footer-caption mb-50">
+                            <div class="footer-tittle">
+                                <h4>Categories</h4>
+                                <ul>
+                                    <li><a href="#">Work</a></li>
+                                    <li><a href="#">Services</a></li>
+                                    <li><a href="#">Products</a></li>
+                                    <li><a href="#">Tips & Tricks</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-xl-3 col-lg-3 col-md-4 col-sm-6">
+                        <div class="single-footer-caption mb-50">
+                            <div class="footer-tittle">
+                                <h4>Quick Links </h4>
+                                <ul>
+                                    <li><a href="#">Privacy Policy</a></li>
+                                    <li><a href="#">Privacy Statement</a></li>
+                                    <li><a href="#">Use of cookies</a></li>
+                                    <li><a href="#">International Editions</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- footer-bottom area -->
+        <div class="footer-bottom-area">
+            <div class="container">
+                <div class="footer-border">
+                    <div class="row d-flex align-items-center">
+                        <div class="col-xl-12 ">
+                            <div class="footer-copy-right text-center">
+                                <p>Copyright &copy;<script>document.write(new Date().getFullYear());</script> All rights reserved | This template is made with <i class="fa fa-heart text-danger" aria-hidden="true"></i> by <a href="https://colorlib.com" target="_blank" rel="nofollow noopener">Colorlib</a></p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</footer>
+<!-- Scroll Up -->
+<div id="back-top" style="display: none; position: fixed; right: 30px; bottom: 30px; z-index: 9999;">
+    <a title="Go to Top" href="#" style="background: #C70D0D; color: #fff; width: 50px; height: 50px; display: flex; align-items: center; justify-content: center; border-radius: 50%; text-decoration: none;"><i class="fa-solid fa-angles-up"></i></a>
+</div>
+
+<!-- JS CDN Dependencies -->
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/SlickNav/1.0.10/jquery.slicknav.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/wow/1.1.2/wow.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/magnific-popup.js/1.1.0/jquery.magnific-popup.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery-nice-select/1.1.0/js/jquery.nice-select.min.js"></script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>
